@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fashion Finds</title>
+
+    <meta name="description" content="Discover trending fashion and clothing products.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            Fashion Finds
+        </div>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <button class="search-btn" onclick="openSearch()">
+            🔍
+        </button>
+
+    </header>
+
+
+    <!-- SEARCH BOX -->
+    <div class="search-container" id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search fashion..."
+            onkeyup="searchProducts()"
+        >
+
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                TRENDING FASHION
+            </p>
+
+            <h1>
+                Find Your Next<br>
+                Favorite Look
+            </h1>
+
+            <p>
+                Discover stylish clothing and fashion products
+                from your favorite stores.
+            </p>
+
+            <a href="#shop" class="hero-button">
+                Explore Fashion →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-container">
+
+            <button onclick="filterCategory('All')">
+                All
+            </button>
+
+            <button onclick="filterCategory('T-Shirts')">
+                T-Shirts
+            </button>
+
+            <button onclick="filterCategory('Shirts')">
+                Shirts
+            </button>
+
+            <button onclick="filterCategory('Jeans')">
+                Jeans
+            </button>
+
+            <button onclick="filterCategory('Hoodies')">
+                Hoodies
+            </button>
+
+            <button onclick="filterCategory('Shoes')">
+                Shoes
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="products-section" id="shop">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="small-title">
+                    OUR COLLECTION
+                </p>
+
+                <h2>
+                    Trending Fashion
+                </h2>
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid" id="productGrid">
+
+            <!-- PRODUCTS WILL APPEAR HERE -->
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about">
+
+        <h2>
+            Discover Your Style
+        </h2>
+
+        <p>
+            We discover trending fashion products and bring
+            them together in one simple place so you can
+            easily find your next favorite look.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>
+                Fashion Finds
+            </h3>
+
+            <p>
+                Discover trending fashion products.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="#">
+                Privacy Policy
+            </a>
+
+            <a href="#">
+                Terms
+            </a>
+
+            <a href="#">
+                Contact
+            </a>
+
+        </div>
+
+
+        <!-- AFFILIATE DISCLOSURE -->
+        <div class="affiliate-disclosure">
+
+            <p>
+                <strong>Affiliate Disclosure:</strong>
+                This website contains affiliate links.
+                If you purchase a product through our links,
+                we may earn a commission at no additional
+                cost to you.
+            </p>
+
+        </div>
+
+
+        <p class="copyright">
+            © 2026 Fashion Finds. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
